@@ -47,6 +47,7 @@ is always how the choice helps the text communicate with its audience.
 
 ## Term 2 visual text
 
+- [Paper 1 Trend Notes: Term 2 Visual Text](https://docs.google.com/document/d/18IQICusUeGPo2DS1byHvy8WIo5DvORzXKZIjUgkjbPg/edit?usp=classroom_web&authuser=1)
 - [Broader Implications Handout](https://docs.google.com/document/d/1zfnoH_uh-LFK-0hJv06Nt9w8SmuCA5yve5fzxxc-s7w/edit)
 - [Model Visual Text Paper 1](https://docs.google.com/document/d/1hpC3ybZ2z7Sj7Deq1qASuuzD4hyAbTrOlvk53mB4K_s/edit)
 - [Sorted List of Devices](https://docs.google.com/document/d/1nVdVKQfJDckXg-XABC0fPtd8qrj-wy-3B3oFFxYh-_M/edit)

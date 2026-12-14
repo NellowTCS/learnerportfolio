@@ -17,6 +17,7 @@ conversation instead of a reading from a script.
 - the global issue my oral focuses on
 - notes and outlines
 - recordings or reflections on practice talks
+- [Speech project Google Doc](https://docs.google.com/document/d/1zenSPG_x1A1cAPNcqr9jC1oR2MBf8wj8oC6TkOcEvtA/edit?usp=classroom_web&authuser=1)
 
 ## Speaking checklist
 
