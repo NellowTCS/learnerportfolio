@@ -77,6 +77,7 @@ and technical ideas.
 
 ## Portfolio Resources
 
+- [Global Issue Handout](https://docs.google.com/document/d/1y6DLq6QkY_xi0jHnTdTpafbM_U37BcE4FzTgDxmI1K4/edit)
 - [Learner Portfolio Overview](https://docs.google.com/document/d/1PMX9OhfhSpJGQKseY6H6N7DcaCuqDHiiAj9Tm536-xs/edit)
 - [IB English Guys](https://ibenglishguys.com/)
 - [Class of 2028 Learner Portfolios tracker](https://docs.google.com/spreadsheets/d/19cn8_rY_V7NYbR2WoJsu_O-048QhD5SJ1NZBl6pcCe4/edit)

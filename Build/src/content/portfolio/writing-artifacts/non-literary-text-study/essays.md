@@ -42,8 +42,21 @@ structure makes the reader understand.
 
 <iframe src="../../../classroom/Joan%20Didion%20-%20On%20Self-Respect.pdf" title="Joan Didion: On Self-Respect" width="100%" height="1200" type="application/pdf"></iframe>
 
+## Zora Neale Hurston, "How It Feels to Be Colored Me"
+
+- [Essay text](https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/zora-neale-hurston-how-it-feels-to-be-colored-me-1928)
+
+> **Global issue:** How racial identity is constructed by the people who look at
+> a person, and how that person can refuse to let their identity be reduced to
+> that gaze.
+
+Hurston's essay is useful because it does not treat race as a fixed fact. The
+essay moves between being "everybody's Zora" and becoming a self that is not
+defined by an audience, which makes it a study in how identity is performed,
+assigned, and resisted.
+
 ## Where I am
 
-I have read all four and worked through them in class. The PETAL paragraphs
-for the first three essays and the text of "On Self-Respect" are attached
-above.
+I have read the essays we studied in class and worked through them there. The
+PETAL paragraphs for the first three and the text of "On Self-Respect" are
+attached above, and the Hurston essay is linked from its original source.

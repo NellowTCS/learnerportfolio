@@ -45,6 +45,18 @@ is always how the choice helps the text communicate with its audience.
 - [IB Guys video (Reader Effect)](https://www.youtube.com/watch?v=CDiaw2_vEKQ)
 - [Reader Effect handout](https://docs.google.com/document/d/1PfKNeP6Fo3HOeWEr6fHhvXWcD7yWcxsmxImoO-bLyJ0/edit)
 
+## Term 2 visual text
+
+- [Broader Implications Handout](https://docs.google.com/document/d/1zfnoH_uh-LFK-0hJv06Nt9w8SmuCA5yve5fzxxc-s7w/edit)
+- [Model Visual Text Paper 1](https://docs.google.com/document/d/1hpC3ybZ2z7Sj7Deq1qASuuzD4hyAbTrOlvk53mB4K_s/edit)
+- [Sorted List of Devices](https://docs.google.com/document/d/1nVdVKQfJDckXg-XABC0fPtd8qrj-wy-3B3oFFxYh-_M/edit)
+- [LINK Sentences Handout](https://docs.google.com/document/d/1lUVw2hrYS_XQ1rroxLzL9SwsYhKtkG06YfQklRR2Ol8/edit)
+
+These are the reference materials for the Term 2 visual text paper. The "sorted
+list" is the one I actually use when I need to name a device quickly; the
+broader implications handout is what keeps a device list from turning into the
+whole analysis.
+
 The completed PETAL paragraph on *Portable Magic* is attached below. It argues
 that Smith's emphasis on materiality means books shape meaning through their
 physical form, not just their words.

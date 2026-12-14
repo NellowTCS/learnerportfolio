@@ -24,6 +24,10 @@ For each device I want:
 | Hyperbole | Deliberate exaggeration. | "All books are really self-help books." | Emphasizes an argument by making the claim difficult to ignore. |
 | Personification | Giving human qualities to something nonhuman. | A book is described as gaining meaning through readers. | Presents an object or idea as active and significant. |
 | Parallelism | Repeating a grammatical structure. | Repeated phrases with the same sentence pattern. | Creates rhythm and gives related ideas equal emphasis. |
+| Chiasmus | Reversing the order of two parallel phrases. | "Ask not what your country can do for you—ask what you can do for your country." | Makes the reversal feel like a turn in thought and balances the two halves. |
+| Antithesis | Placing opposing ideas in parallel structure. | "It was the best of times, it was the worst of times." | Makes a contrast sharp and easy to remember. |
+| Anaphora | Repeating a word or phrase at the start of successive clauses. | "We shall fight on the beaches, we shall fight on the landing grounds..." | Builds rhythm and urgency through accumulation. |
+| Epistrophe | Repeating a word or phrase at the end of successive clauses. | "...government of the people, by the people, for the people..." | Drives home a key idea by returning to it at the end of each clause. |
 
 The effect column is provisional until I connect the device to a specific
 audience, purpose, and context. A device without a context is just vocabulary.
@@ -50,4 +54,6 @@ detail gives the larger judgment a concrete emotional form.
 - [Imagery class notes and practice: Agenda #8](https://docs.google.com/presentation/d/18lzRI7f5bWnyOedXYy6lmI8LfhOLyvbAFvG6dL1t4yY/edit)
 - [Tone Cheat Sheet](https://docs.google.com/document/d/1GGQ6HN1jka7Vf_Kb21VJiZxi0DnOguQbIJKPZHN3MB0/edit)
 - [Focusing on a global issue](https://docs.google.com/document/d/1y6DLq6QkY_xi0jHnTdTpafbM_U37BcE4FzTgDxmI1K4/edit)
+- [Devices Commonly Found in Eulogies (Slide 8, Lesson 31)](https://docs.google.com/presentation/d/1XuBveig4ybDfiQ8XhbTjSNhAxf8yPHIFivnGDPBNr5o/edit)
+- [List of Repetition Devices](https://docs.google.com/document/d/1wxKSzPC-GTqsvqe5UrfCa9yWAAxQbPb_FGwLlDF9g2c/edit)
 - [Rhetorical Triangle Blank Handout](https://drive.google.com/file/d/1Coa0fDSJEMTu-mPnbJ2nZ68BpsMvxhM6/view)
