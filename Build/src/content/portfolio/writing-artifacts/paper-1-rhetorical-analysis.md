@@ -31,4 +31,4 @@ The PETAL paragraph and the Diagnostic Paper 1 are attached below.
 
 The Diagnostic is a review of an AYO concert blog by Caitlin Annesley. I worked
 through hyperbole, imagery, and juxtaposition, and the teacher marked it up in
-the margins. The PETAL paragraph on Portable Magic is done.
+the margins. The PETAL paragraph on Portable Magic is done. The Term 2 visual text handouts are linked above.

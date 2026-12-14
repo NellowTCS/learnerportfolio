@@ -23,12 +23,16 @@ devices employed.
 > **Global issue:** How a community decides who belongs to it after violence,
 > and what a leader's language asks the living to do with their grief.
 
+<iframe src="../../../classroom/Jacinda%20Ardern%20Triangle.pdf" title="Thesis and triangle: Jacinda Ardern, Christchurch memorial speech" width="100%" height="900" type="application/pdf"></iframe>
+
 ## George W. Bush, 9/11 address
 
 - [Speech transcript](https://georgewbush-whitehouse.archives.gov/news/releases/2001/09/20010911-16.html)
 
 > **Global issue:** How political rhetoric turns an attack into a moral
 > conflict and defines a nation's purpose in the language of good and evil.
+
+<iframe src="../../../classroom/George%20W%20Bush%20Triangle.pdf" title="Thesis and triangle: George W. Bush, 9/11 address" width="100%" height="900" type="application/pdf"></iframe>
 
 ## Winston Churchill, wartime speech
 
@@ -37,12 +41,16 @@ devices employed.
 > **Global issue:** How wartime language defines courage and endurance as
 > shared obligations, and how it asks ordinary people to accept sacrifice.
 
+<iframe src="../../../classroom/Winston.%20Churchill%20and%20Lincoln%20Paragraph.pdf" title="PETAL paragraph: Winston Churchill, wartime speech" width="100%" height="900" type="application/pdf"></iframe>
+
 ## Abraham Lincoln, Gettysburg Address
 
 - [Speech transcript](https://docs.google.com/document/d/1iX-KGrUVBl5Fk5KSlLQ9hIQQ2OpYnFgiZVwc2eUFV5o/edit?usp=sharing)
 
 > **Global issue:** How a nation uses the memory of the dead to redefine its
 > founding ideals and to describe the work that is still unfinished.
+
+<iframe src="../../../classroom/Winston.%20Churchill%20and%20Lincoln%20Paragraph.pdf" title="PETAL paragraph: Abraham Lincoln, Gettysburg Address" width="100%" height="900" type="application/pdf"></iframe>
 
 ## Earl Spencer, Eulogy for Diana
 
@@ -57,6 +65,8 @@ devices employed.
 
 > **Global issue:** How humor and irreverence can function as grief, and how a
 > eulogy can celebrate a life by refusing the expected solemnity.
+
+<iframe src="../../../classroom/Graham%20Chapman%20Triangle.pdf" title="Thesis and triangle: John Cleese, Eulogy for Graham Chapman" width="100%" height="900" type="application/pdf"></iframe>
 
 ## John F. Kennedy, Inaugural Address
 
@@ -88,7 +98,5 @@ devices employed.
 
 ## Where I am
 
-The transcript for each speech and a global issue statement are in place. The
-next step is to build the thesis and PETAL work around those statements, paying
-attention to how each speech handles repetition, direct address, and the
-occasion it was written for.
+Each speech has a transcript and a global issue statement. The thesis and triangle work is attached for Ardern, Bush, and Cleese, and the PETAL paragraphs
+for Churchill and Gettysburg are attached as well.

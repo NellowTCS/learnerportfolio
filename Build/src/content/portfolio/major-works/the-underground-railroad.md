@@ -25,7 +25,4 @@ _"If you want to see what this nation is all about..."_
 
 ## What I still need to add
 
-Notes on plot, characters, themes, and quotes. The motif trackers above are the
-starting point. I want to work out what the railroad as a literal machine says
-about the railroad as a metaphor, and how that ties into the Tuskegee material
-we read alongside it.
+Notes on plot, characters, themes, and quotes. The trackers and the motif presentation are linked above and are the starting point. I want to work out what the railroad as a literal machine says about the railroad as a metaphor, and how that ties into the Tuskegee material we read alongside it.

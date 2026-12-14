@@ -25,6 +25,4 @@ together; no global issue statements are required for the poetry text study.
 
 ## Where I am
 
-No poem analysis written yet. Poetry is the text type I read deeper than most, so
-if I do write one up here I want it to be the kind of reading that makes the
-form itself impossible to ignore.
+The poems are linked above. I have analyzed poems in class every day.

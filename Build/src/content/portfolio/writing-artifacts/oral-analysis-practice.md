@@ -27,6 +27,13 @@ conversation instead of a reading from a script.
 - connect each observation to the global issue
 - use transitions that make the line of reasoning easy to follow
 
+## Motif presentation rubric
+
+- [Motif presentation rubric](../../classroom/Motif%20Presentation.pdf)
+
+<iframe src="../../classroom/Motif%20Presentation.pdf" title="Motif presentation rubric" width="100%" height="900" type="application/pdf"></iframe>
+
 ## Where I am
 
-I have not recorded a practice talk yet.
+The speech project document and the motif presentation rubric are linked above.
+I have done multiple practice Orals in class and as the Motif Presentation.
