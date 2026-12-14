@@ -14,3 +14,7 @@ order: 30
 - [HL Essay formatting, polishing, and self-evaluation guide](https://drive.google.com/file/d/1_l5HJvM0rhKJk_gbrtSWg8mpx0ftDpCP/view)
 - [HL Essay: _Chronicle of a Death Foretold_](https://docs.google.com/document/d/1uHNcWijCisMKERQrmI6qG68Yip5fcgoHHSTw3H3lXFQ/edit)
 - [Top 100 Analytical Verbs (Past Tense)](https://docs.google.com/document/d/1xiypE83t4EL-1kXKlrlvAKbb4w9camk_BVs-zIBa1Bg/edit)
+
+The scanned HL Essay with Ms. Kott's feedback is attached below.
+
+<iframe src="../../classroom/HL%20Essay.pdf" title="Scanned HL Essay with Kott's feedback" width="100%" height="1200" type="application/pdf"></iframe>

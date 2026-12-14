@@ -45,6 +45,7 @@ structure makes the reader understand.
 ## Zora Neale Hurston, "How It Feels to Be Colored Me"
 
 - [Essay text](https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/zora-neale-hurston-how-it-feels-to-be-colored-me-1928)
+- [Scanned PETAL paragraph](../../../classroom/Practice%20Metaphor%20Paragraph.pdf)
 
 > **Global issue:** How racial identity is constructed by the people who look at
 > a person, and how that person can refuse to let their identity be reduced to
@@ -55,8 +56,8 @@ essay moves between being "everybody's Zora" and becoming a self that is not
 defined by an audience, which makes it a study in how identity is performed,
 assigned, and resisted.
 
+<iframe src="../../../classroom/Practice%20Metaphor%20Paragraph.pdf" title="PETAL paragraph: Hurston, How It Feels to Be Colored Me" width="100%" height="900" type="application/pdf"></iframe>
+
 ## Where I am
 
-I have read the essays we studied in class and worked through them there. The
-PETAL paragraphs for the first three and the text of "On Self-Respect" are
-attached above, and the Hurston essay is linked from its original source.
+I have read the essays we studied in class and worked through them there. The PETAL paragraphs for the first three, the Hurston metaphor paragraph, and the text of "On Self-Respect" are attached above. The Hurston essay itself is linked from its original source.

@@ -20,15 +20,19 @@ The agenda decks establish the practice and Term 1 assignment requirements.
 
 - [Completed PETAL paragraph: "Portable Magic"](../../classroom/Neel%20Jaiswal-%20Practice%20PEAL.pdf)
 - [Completed Diagnostic Paper 1: AYO blog review](../../classroom/Neel%20Jaiswal%20-%20Diagnostic.pdf)
+- [Completed Term 2 Paper 1: Visual Text](../../classroom/Term%202%20Paper%201.pdf)
+- [Term 3 Paper 1: Speech](https://docs.google.com/document/d/1JF1QlLgsHt_E7makGNE88BmbPwEdbzCOCKKmcZysVxo/edit?tab=t.0)
 
-The PETAL paragraph and the Diagnostic Paper 1 are attached below.
+The PETAL paragraph, the Diagnostic Paper 1, and the Term 2 Paper 1 are attached below. The Term 3 speech paper is linked from Google Docs.
 
 <iframe src="../../classroom/Neel%20Jaiswal-%20Practice%20PEAL.pdf" title="Portable Magic PETAL paragraph" width="100%" height="900" type="application/pdf"></iframe>
 
 <iframe src="../../classroom/Neel%20Jaiswal%20-%20Diagnostic.pdf" title="Diagnostic Paper 1: AYO blog review" width="100%" height="1200" type="application/pdf"></iframe>
 
+<iframe src="../../classroom/Term%202%20Paper%201.pdf" title="Term 2 Paper 1: Visual Text" width="100%" height="1200" type="application/pdf"></iframe>
+
 ## Where I am
 
 The Diagnostic is a review of an AYO concert blog by Caitlin Annesley. I worked
 through hyperbole, imagery, and juxtaposition, and the teacher marked it up in
-the margins. The PETAL paragraph on Portable Magic is done. The Term 2 visual text handouts are linked above.
+the margins. The PETAL paragraph on Portable Magic is done. The Term 2 visual text handouts and the Term 2 paper are linked above, and the Term 3 speech paper is linked from Google Docs.

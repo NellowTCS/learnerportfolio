@@ -71,6 +71,7 @@ devices employed.
 ## John F. Kennedy, Inaugural Address
 
 - [Speech transcript](https://docs.google.com/document/d/1RVNT2cL3WRHEkyw0wv8YCmgAo5WDD2DwQNPXLhXle_I/edit?usp=sharing)
+- [Response questions](https://docs.google.com/document/d/11ipM7KDcyTV-hkUvkDRvmwmA-8WyhN37zYeobzNYWzU/edit?tab=t.0)
 
 > **Global issue:** How civic rhetoric defines duty and asks citizens to place
 > collective purpose above private interest.
@@ -78,6 +79,7 @@ devices employed.
 ## Abraham Lincoln, Second Inaugural Address
 
 - [Speech transcript](https://docs.google.com/document/d/1_jfI5oXvwi9fRegZAaOCpem0vY5jRhY58rC9RZnegAg/edit?usp=sharing)
+- [Response questions](https://docs.google.com/document/d/11ipM7KDcyTV-hkUvkDRvmwmA-8WyhN37zYeobzNYWzU/edit?tab=t.0)
 
 > **Global issue:** The relationship between justice and mercy after a civil
 > conflict, and how a leader asks a divided nation to imagine reconciliation.
